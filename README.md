@@ -4,7 +4,7 @@
 
 HeadVoice is a webcam communication aid for people who cannot speak clearly or use their hands. The user tilts their head to highlight a message, holds a long blink to confirm it, and the computer says it out loud. A short calibration fits the interface to how the person can move, and an AI agent keeps adjusting it as they tire, using only measurements from OpenCV. Nothing is ever spoken without the user's own confirming blink.
 
-Entry for the OpenCV AI Competition 2026. Research and education prototype, **not a medical device**.
+Research and education prototype, **not a medical device**.
 
 | | |
 | --- | --- |
